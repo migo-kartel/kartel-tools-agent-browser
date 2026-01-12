@@ -1,0 +1,24 @@
+{
+  "name": "kartel-tools-agent-browser",
+  "description": "Comprehensive browser automation, debugging, and AI agent patterns using agent-browser CLI from Vercel Labs. Provides skills for headless browser automation, web scraping, UI testing, debugging, and building autonomous AI agents that control web browsers.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Kartel Tools",
+    "email": "tools@kartel.dev"
+  },
+  "keywords": [
+    "browser",
+    "automation",
+    "playwright",
+    "ai-agent",
+    "web-scraping",
+    "debugging",
+    "headless",
+    "testing"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/migo-kartel/kartel-tools-agent-browser"
+  },
+  "license": "MIT"
+}
