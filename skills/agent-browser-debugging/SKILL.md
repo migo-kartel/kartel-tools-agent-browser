@@ -1,9 +1,19 @@
 ---
-name: kartel-tools-agent-browser-debugging
-description: Browser debugging and troubleshooting with agent-browser CLI. Use when debugging web pages, inspecting console logs, viewing network requests, tracing browser actions, highlighting elements, capturing errors, or diagnosing browser automation issues. Triggers include browser debugging, console logs, network inspection, page errors, trace recording, element highlighting, and troubleshooting browser automation.
+name: agent-browser-debugging
+description: "Comprehensive browser debugging and troubleshooting. Tools for console inspection, network monitoring, and trace recording."
+agent_browser_version: "0.8.5"
 ---
 
-# Browser Debugging with agent-browser
+# Browser Debugging
+
+> [!IMPORTANT]
+> **Prerequisite**: Before using any browser tools, you **MUST** verify your local installation matches the skill version:
+> ```bash
+> agent-browser --version
+> ```
+> If the version is below `0.8.5`, update using `bun install -g agent-browser@latest`.
+
+This skill provides comprehensive guidance for debugging web applications and browser automation using the `agent-browser` CLI.
 
 This skill provides comprehensive guidance for debugging web applications and browser automation using the `agent-browser` CLI from Vercel Labs.
 

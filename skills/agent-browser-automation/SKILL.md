@@ -1,9 +1,19 @@
 ---
-name: kartel-tools-agent-browser-automation
-description: Browser automation using agent-browser CLI from Vercel Labs. Use when automating web browsers, clicking elements, filling forms, taking screenshots, navigating pages, handling tabs, or performing any browser-based automation tasks. Triggers include browser automation, web scraping, UI testing, form filling, page navigation, click automation, screenshot capture, and Playwright-based automation.
+name: agent-browser-automation
+description: "High-performance browser automation using the agent-browser CLI. Optimized for speed and minimal context usage."
+agent_browser_version: "0.8.5"
 ---
 
-# Browser Automation with agent-browser
+# Browser Automation
+
+> [!IMPORTANT]
+> **Prerequisite**: Before using any browser tools, you **MUST** verify your local installation matches the skill version:
+> ```bash
+> agent-browser --version
+> ```
+> If the version is below `0.8.5`, update using `bun install -g agent-browser@latest`.
+
+This skill provides comprehensive guidance for browser automation using the `agent-browser` CLI - a headless browser automation tool optimized for AI agents.
 
 This skill provides comprehensive guidance for browser automation using the `agent-browser` CLI from Vercel Labs - a headless browser automation tool optimized for AI agents.
 

@@ -1,0 +1,28 @@
+{
+    "name": "kartel-tools",
+    "owner": {
+        "name": "Kartel Inc.",
+        "email": "logi@kartel-inc.sh"
+    },
+    "plugins": [
+        {
+            "name": "agent-browser",
+            "source": "./skills/agent-browser",
+            "description": "AI agent patterns for browser control."
+        },
+        {
+            "name": "agent-browser-automation",
+            "source": "./skills/agent-browser-automation",
+            "description": "High-performance browser automation."
+        },
+        {
+            "name": "agent-browser-debugging",
+            "source": "./skills/agent-browser-debugging",
+            "description": "Comprehensive browser debugging."
+        }
+    ],
+    "metadata": {
+        "description": "Kartel's collection of tools, agents and automation",
+        "version": "1.0.0"
+    }
+}

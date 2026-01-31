@@ -1,9 +1,19 @@
 ---
-name: kartel-tools-agent-browser-ai-patterns
-description: AI agent patterns for browser automation with agent-browser CLI. Use when building AI agents that control browsers, creating autonomous web agents, implementing LLM-driven browser automation, or designing agentic browser workflows. Triggers include AI browser agent, autonomous web agent, LLM browser control, agentic browser patterns, AI web automation, and building browser agents.
+name: agent-browser
+description: "AI agent patterns for browser control. Best practices for snapshot-based interaction, agentic loops, and multi-agent browser workflows."
+agent_browser_version: "0.8.5"
 ---
 
-# AI Agent Browser Patterns
+# Browser Agent Patterns
+
+> [!IMPORTANT]
+> **Prerequisite**: Before using any browser tools, you **MUST** verify your local installation matches the skill version:
+> ```bash
+> agent-browser --version
+> ```
+> If the version is below `0.8.5`, update using `bun install -g agent-browser@latest`.
+
+This skill provides patterns and best practices for building AI agents that control web browsers using the `agent-browser` CLI.
 
 This skill provides patterns and best practices for building AI agents that control web browsers using the `agent-browser` CLI from Vercel Labs.
 
@@ -164,6 +174,32 @@ async function agentLoop(goal) {
     browser('wait --load networkidle');
   }
 }
+```
+
+## Advanced Agent Patterns (v0.8.5+)
+
+### 1. Attaching to Existing Browsers (CDP)
+If a user already has a browser running with Chrome DevTools Protocol (CDP) enabled, you can attach to it instead of starting a new instance:
+
+```bash
+# Attach to local Chrome (often port 9222)
+agent-browser --cdp 9222 snapshot -i
+```
+
+### 2. Real-time Observation (WebSocket Streaming)
+Enable a WebSocket stream to allow external monitors or humans to watch the agent work in real-time:
+
+```bash
+# Enable stream on port 9223
+AGENT_BROWSER_STREAM_PORT=9223 agent-browser open https://example.com
+```
+
+### 3. Persistent Agent Profiles
+Use persistent profiles to maintain sessions across multiple script runs or reboots:
+
+```bash
+# Use a specific profile directory
+agent-browser --profile ~/.browser-agent-1 open https://authenticated-site.com
 ```
 
 ## Action Space for AI Agents
